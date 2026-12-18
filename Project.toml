@@ -1,4 +1,4 @@
-version = "23.1.6+1"
+version = "23.1.6+2"
 name = "AMDGPU_LLVM_Backend_jll"
 uuid = "cc5c0156-bd05-5a77-8a68-bb0aafb29019"
 

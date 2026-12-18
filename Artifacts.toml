@@ -1,29 +1,29 @@
 [[AMDGPU_LLVM_Backend]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bfc3721c90404ad9adfe95a87b58f88e797e1c65"
+git-tree-sha1 = "5bdc956ecf38ad987fcc35c2085bb7c8611ed17d"
 libc = "glibc"
 os = "linux"
 
     [[AMDGPU_LLVM_Backend.download]]
-    sha256 = "e27a868298e228894351420d94bcf455e665049e1ae9ef999678cc26f6e0375f"
-    url = "https://github.com/JuliaBinaryWrappers/AMDGPU_LLVM_Backend_jll.jl/releases/download/AMDGPU_LLVM_Backend-v23.1.6+1/AMDGPU_LLVM_Backend.v23.1.6.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "fb53cd848b1f0a5b48d13c5a1d571b74b2b546739d21b6e0897a35d001371141"
+    url = "https://github.com/JuliaBinaryWrappers/AMDGPU_LLVM_Backend_jll.jl/releases/download/AMDGPU_LLVM_Backend-v23.1.6+2/AMDGPU_LLVM_Backend.v23.1.6.aarch64-linux-gnu-cxx11.tar.gz"
 [[AMDGPU_LLVM_Backend]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9eec94496ef1cf172a792f2fee0593d4ca98b4b9"
+git-tree-sha1 = "06ce1c3ce4d76e668d4f1207fa1bfdcedf7fa006"
 libc = "glibc"
 os = "linux"
 
     [[AMDGPU_LLVM_Backend.download]]
-    sha256 = "82e0b6580940423ede2974373803b12d90a1efcc9b5bb4c3db2f44f8358118b9"
-    url = "https://github.com/JuliaBinaryWrappers/AMDGPU_LLVM_Backend_jll.jl/releases/download/AMDGPU_LLVM_Backend-v23.1.6+1/AMDGPU_LLVM_Backend.v23.1.6.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "c1cd9217ba6b99dddffe713f88162c446b7ae2c7665683fd4be47352beb3c438"
+    url = "https://github.com/JuliaBinaryWrappers/AMDGPU_LLVM_Backend_jll.jl/releases/download/AMDGPU_LLVM_Backend-v23.1.6+2/AMDGPU_LLVM_Backend.v23.1.6.x86_64-linux-gnu-cxx11.tar.gz"
 [[AMDGPU_LLVM_Backend]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "de9acb413ef9d44a0fa2a702e4f4541094572483"
+git-tree-sha1 = "b8e554429dd2cd350abf6e3190cc6bbb9dbbf1f5"
 os = "windows"
 
     [[AMDGPU_LLVM_Backend.download]]
-    sha256 = "88165655c9901c5251a4a070707e3767fbe3ea2bd8d39ef7f485bbadb4f5e54b"
-    url = "https://github.com/JuliaBinaryWrappers/AMDGPU_LLVM_Backend_jll.jl/releases/download/AMDGPU_LLVM_Backend-v23.1.6+1/AMDGPU_LLVM_Backend.v23.1.6.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "699fc49e3b96e29041cbd10f864ed9a3bc57b47eeb8e91b644222676142eaef4"
+    url = "https://github.com/JuliaBinaryWrappers/AMDGPU_LLVM_Backend_jll.jl/releases/download/AMDGPU_LLVM_Backend-v23.1.6+2/AMDGPU_LLVM_Backend.v23.1.6.x86_64-w64-mingw32-cxx11.tar.gz"
